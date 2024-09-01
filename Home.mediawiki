@@ -1,0 +1,4 @@
+A aplicação tem como funcionalidade realizar a checagem do CPF do usuario, retornando se o CPF esta ok ou não:
+https://github.com/user-attachments/assets/587c8483-6b3f-484f-b91b-139c8daf6309
+
+
